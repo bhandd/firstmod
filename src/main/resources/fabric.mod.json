@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "firstmod",
+	"version": "${version}",
+	"name": "FirstMod",
+	"description": "This is my first minecraft mod!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+      "homepage": "https://bhandd.se/",
+      "sources": "https://github.com/bhandd/FirstMod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/firstmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.axl.firstmod.FirstMod"
+		],
+		"fabric-datagen": [
+			"com.axl.firstmod.FirstModDataGenerator"
+		],
+      "client" : [
+        "com.axl.firstmod.FirstModClient"
+      ]
+	},
+	"mixins": [
+		"firstmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
